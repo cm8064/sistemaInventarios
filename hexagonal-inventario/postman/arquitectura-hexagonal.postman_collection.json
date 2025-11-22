@@ -1,0 +1,326 @@
+{
+	"info": {
+		"_postman_id": "4c8ded4c-7c24-49d2-9870-e4ab82b3ac7d",
+		"name": "arquitectura-hexagonal",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "16279889",
+		"_collection_link": "https://speeding-astronaut-285610.postman.co/workspace/general~3e099019-1cac-4b21-bac8-1630948bcf25/collection/16279889-4c8ded4c-7c24-49d2-9870-e4ab82b3ac7d?action=share&source=collection_link&creator=16279889"
+	},
+	"item": [
+		{
+			"name": "get-products",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8083/api/existencias/productos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"api",
+						"existencias",
+						"productos"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get-product",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8083/api/existencias/productos/SKU-1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"api",
+						"existencias",
+						"productos",
+						"SKU-1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "product-transactions",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8083/api/existencias/productos/SKU-1/movimientos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"api",
+						"existencias",
+						"productos",
+						"SKU-1",
+						"movimientos"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "status",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8083/api/existencias/status",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"api",
+						"existencias",
+						"status"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "product-input",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"sku\": \"SKU-1\",\n  \"cantidad\": 5\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8083/api/stock/entrada",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"api",
+						"stock",
+						"entrada"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "product-ouput",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"sku\": \"SKU-1\",\n  \"cantidad\": 3\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8083/api/stock/salida",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"api",
+						"stock",
+						"salida"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "search-product-by-name",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8083/api/existencias/productos/buscar?nombre=teclado",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"api",
+						"existencias",
+						"productos",
+						"buscar"
+					],
+					"query": [
+						{
+							"key": "nombre",
+							"value": "teclado"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "search-product-by-category",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8083/api/existencias/productos/buscar?categoria=Periféricos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"api",
+						"existencias",
+						"productos",
+						"buscar"
+					],
+					"query": [
+						{
+							"key": "categoria",
+							"value": "Periféricos"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "sarch-products-by-all",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8083/api/existencias/productos/buscar",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"api",
+						"existencias",
+						"productos",
+						"buscar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "verify-products-stock",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"items\": [\n    {\n      \"sku\": \"SKU-1\",\n      \"cantidad\": 5\n    },\n    {\n      \"sku\": \"SKU-2\",\n      \"cantidad\": 10\n    }\n  ]\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8083/api/pos/verificar-stock",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"api",
+						"pos",
+						"verificar-stock"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "procesar-venta",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"items\": [\n      {\"sku\": \"SKU-1\", \"cantidad\": 3},\n      {\"sku\": \"SKU-2\", \"cantidad\": 5}\n    ]\n  }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8083/api/pos/procesar-venta",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"api",
+						"pos",
+						"procesar-venta"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
